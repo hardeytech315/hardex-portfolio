@@ -1,0 +1,181 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: "Roboto", sans-serif;
+    color: white;
+}
+
+header {
+    background-color: #1f2135;
+    padding: 28px 98px;
+}
+
+.hori {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+#brandlogo {
+    height: 30px;
+    width: 90%;
+}
+
+.navItem {
+    list-style-type: none;
+    margin-right: 11px;
+}
+
+.navItem a {
+    text-decoration: none;
+    color: white;
+    font-weight: 700;
+}
+
+.navItem a:hover {
+    text-decoration: underline;
+    color: #ff4a56;
+}
+
+ #home{
+background-color: #24263b;
+padding: 28px 98px;
+display: flex;
+ }
+#social-icon {
+   padding: 60px 98px; 
+}
+#Socialicon{
+    display: flex;
+
+}
+.social { 
+    width: 35px;
+    border: 2px solid #ff4a56;
+    height: 35px;
+    border-radius: 100%;
+    align-items: center;
+    justify-content: center;
+    flex-direction: column;
+    display: flex;
+    margin-right: 20px;
+    margin-bottom: 20px;
+}
+#profileName{
+    font-size: 50px;
+}
+#btnmy-portfolio:hover{
+    color: #ff4a56;
+}
+#homeText {
+    font-size: 25px;
+    padding-bottom: 18px;
+}
+
+.btn {
+    font-size: 18px;
+    padding: 8px 28px;
+    border: 2px solid #ff4a56;
+    border-radius: 20px;
+    background-color: #24263b;
+    margin-right: 18px;
+}
+
+#btnplay {
+    background-color: #ff4a56;
+}
+
+.btnmy-portfolio:hover {
+    color: #ff4a56;
+}
+
+#picture-1 {
+    margin-left: 130px;
+    width: 400px;
+}
+
+#service {
+    background-color: #13162f;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    text-align: center;
+}
+
+.Redtext {
+    color: #ff4a56;
+    font-weight: 900;
+    padding: 16px 0;
+    padding-top: 60px;
+}
+h2{
+    font-size: 60px;
+}
+.serviceP{
+  font-size: 15px;
+  padding: 40px 40px;
+}
+
+#serviceTop {
+    width: 400;
+    margin-bottom: 20px;
+    display: flex;
+    text-align: center;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center; 
+}
+
+hr {
+    border: 2px solid #ff4a56;
+    width: 70px;
+    text-align: center;
+    margin: 16px 0;
+}
+
+.servicesCard {
+    width: 300px;
+    height: 300px;
+    background-color: #24263b;
+    margin: 20px;
+    padding: 38px;
+    text-align: left;
+    border-radius: 18px;
+}
+
+#serviceBottom :hover {
+background-color: #ff4a56;
+}
+
+
+.servicesCard h3 {
+    padding: 28px 0;
+}
+
+#serviceBottom {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    flex-wrap: wrap
+}
+
+#about{
+    background-color: #24263b;
+    justify-content: center;
+    padding-left: 20px;
+}
+
+#aboutTop{
+    padding-left: 400px;
+}
+#aboutBottom{
+    display: flex;
+    justify-content: space-between;
+}
+#aboutme{
+    justify-content: center;
+    padding-left: 500px;
+    padding: 100px 100px;
+}
